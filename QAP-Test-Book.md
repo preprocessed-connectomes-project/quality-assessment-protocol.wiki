@@ -45,3 +45,6 @@ The following wiki page contains ideas for tests to perform on new releases of Q
   * Point to a csv that does not follow the AWS credential format (expected behavior: throws an error).
  * In general:
   * Try to mix and match new YAML keys with keys from previous versions of QAP (expected behavior: deprecated keys should be ignored).
+
+# Benchmarking
+ * Get timing for different permutations of several cores for a 2 subject run (combine w/ _num_subjects_per_bundle_ and _num_subjects_per_run_ tests perhaps).
